@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#FFC83D"/>
+  <circle cx="256" cy="286" r="176" fill="#FFE49A"/>
+  <rect x="150" y="150" width="212" height="270" rx="60" fill="#FFFFFF" stroke="#14130F" stroke-width="14"/>
+  <clipPath id="j"><rect x="157" y="157" width="198" height="256" rx="53"/></clipPath>
+  <path clip-path="url(#j)" d="M140 268 Q198 248 256 268 T372 268 V430 H140 Z" fill="#FFE7B0" stroke="#14130F" stroke-width="10"/>
+  <circle cx="226" cy="318" r="12" fill="#14130F"/>
+  <circle cx="286" cy="318" r="12" fill="#14130F"/>
+  <path d="M236 346 Q256 366 276 346" fill="none" stroke="#14130F" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="200" cy="384" r="9" fill="#FFFFFF" stroke="#14130F" stroke-width="5"/>
+  <circle cx="318" cy="390" r="12" fill="#FFFFFF" stroke="#14130F" stroke-width="5"/>
+  <rect x="134" y="118" width="244" height="56" rx="22" fill="#FF6B3D" stroke="#14130F" stroke-width="14"/>
+  <path d="M188 124 V168 M240 124 V168 M292 124 V168 M344 124 V168" stroke="#FFFFFF" stroke-width="10" stroke-opacity="0.8"/>
+</svg>
